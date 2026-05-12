@@ -4,7 +4,7 @@ Projet TypeScript sans framework, avec stockage natif en IndexedDB, organisé po
 
 ## Rôle du dépôt
 
-Ce dépôt doit servir de base commune. Le but n’est pas seulement de faire fonctionner l’application, mais de permettre à plusieurs personnes d’écrire du code en parallèle sans casser le travail des autres.
+Ce dépôt sert de base commune. Le projet peut utiliser `package.json` pour centraliser les scripts (build, start, test). Si l'équipe préfère, des scripts shell sont également fournis dans `scripts/` pour une alternative sans installer de dépendances locales.
 
 ## Règles communes
 
@@ -114,6 +114,24 @@ Livrable attendu:
 - Quand deux binômes ont besoin du même fichier, un seul modifie et l’autre vérifie.
 - Les conflits doivent être résolus par le binôme propriétaire du fichier concerné.
 - Les refontes larges ne doivent jamais être mélangées à une correction mineure.
+
+## Démarrer localement
+
+1. Installer les dépendances (si vous utilisez des outils locaux) :
+
+```bash
+npm install
+```
+
+2. Scripts utiles (définis dans `package.json`) :
+
+```bash
+npm run build   # compile TypeScript
+npm start       # lance le serveur de dev (scripts/dev.sh)
+npm test        # lance les tests
+```
+
+Alternativement, si vous ne souhaitez pas installer de dépendances locales, des scripts shell existent dans `scripts/` pour lancer un serveur HTTP simple (Python) et un `Makefile` propose des cibles `run` et `build`.
 
 ## Ordre de construction conseillé
 
