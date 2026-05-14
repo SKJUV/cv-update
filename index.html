@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Groupe — ICT202</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════
+     HEADER
+════════════════════════════════════ -->
+<header class="header">
+  <div class="header-inner">
+    <div class="header-logo">
+      <span class="logo-dot"></span>
+      <span>CV<strong>Groupe</strong></span>
+    </div>
+    <span class="header-course">ICT202 — Développement Mobile</span>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════
+     PAGE 1 : ACCUEIL
+════════════════════════════════════ -->
+<section id="home-view">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="badge">ICT202 — Développement Mobile</span>
+      <h1>Notre <span>Équipe</span></h1>
+      <p class="subtitle">
+        Découvrez les profils, compétences et parcours des membres du groupe
+      </p>
+      <div class="stats">
+        <div class="stat-item"><h2>8</h2><p>Membres</p></div>
+        <div class="stat-sep"></div>
+        <div class="stat-item"><h2>9</h2><p>Groupe</p></div>
+        <div class="stat-sep"></div>
+        <div class="stat-item"><h2>2026</h2><p>Promotion</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTE MEMBRES -->
+  <section class="members">
+    <div class="members-header">
+      <h2>Membres du Groupe</h2>
+      <p>Cliquez sur une carte pour consulter le CV</p>
+    </div>
+
+    <div class="member-grid">
+
+      <div class="member-card" data-key="kv">
+        <div class="card-top purple">
+          <img src="assets/images/kv.jpg" alt="KENGNE VIANNEY" />
+        </div>
+        <div class="card-body">
+          <h3>KENGNE VIANNEY</h3>
+          <p>Frontend Developer</p>
+          <button class="view-btn">Voir le CV →</button>
+        </div>
+      </div>
+
+      <div class="member-card" data-key="alice">
+        <div class="card-top blue">
+          <img src="assets/images/alice.jpg" alt="Alice Dupont" />
+        </div>
+        <div class="card-body">
+          <h3>Alice Dupont</h3>
+          <p>UI Designer</p>
+          <button class="view-btn">Voir le CV →</button>
+        </div>
+      </div>
+
+      <div class="member-card" data-key="john">
+        <div class="card-top pink">
+          <img src="assets/images/john.jpg" alt="John Doe" />
+        </div>
+        <div class="card-body">
+          <h3>John Doe</h3>
+          <p>Backend Developer</p>
+          <button class="view-btn">Voir le CV →</button>
+        </div>
+      </div>
+
+      <div class="member-card" data-key="m4">
+        <div class="card-top purple">
+          <img src="assets/images/m4.jpg" alt="Marie Claire" />
+        </div>
+        <div class="card-body">
+          <h3>Marie Claire</h3>
+          <p>Frontend Dev</p>
+          <button class="view-btn">Voir le CV →</button>
+        </div>
+      </div>
+
+      <div class="member-card" data-key="m5">
+        <div class="card-top blue">
+          <img src="assets/images/m5.jpg" alt="Paul Martin" />
+        </div>
+        <div class="card-body">
+          <h3>Paul Martin</h3>
+          <p>Mobile Dev</p>
+          <button class="view-btn">Voir le CV →</button>
+        </div>
+      </div>
+
+      <div class="member-card" data-key="m6">
+        <div class="card-top pink">
+          <img src="assets/images/m6.jpg" alt="Sophie N" />
+        </div>
+        <div class="card-body">
+          <h3>Sophie N</h3>
+          <p>UI/UX Designer</p>
+          <button class="view-btn">Voir le CV →</button>
+        </div>
+      </div>
+
+      <div class="member-card" data-key="m7">
+        <div class="card-top purple">
+          <img src="assets/images/m7.jpg" alt="Kevin A" />
+        </div>
+        <div class="card-body">
+          <h3>Kevin A</h3>
+          <p>Full Stack Dev</p>
+          <button class="view-btn">Voir le CV →</button>
+        </div>
+      </div>
+
+      <div class="member-card" data-key="m8">
+        <div class="card-top blue">
+          <img src="assets/images/m8.jpg" alt="Jean Duval" />
+        </div>
+        <div class="card-body">
+          <h3>Jean Duval</h3>
+          <p>Node.js Developer</p>
+          <button class="view-btn">Voir le CV →</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 CV Groupe — ICT202</p>
+  </footer>
+
+</section>
+
+<!-- ═══════════════════════════════════
+     PAGE 2 : CV DÉTAILLÉ
+════════════════════════════════════ -->
+<section id="cv-view" hidden>
+
+  <div class="cv-topbar">
+    <button id="btn-back" class="btn-back">← Retour à l'accueil</button>
+  </div>
+
+  <div class="cv-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="cv-sidebar">
+      <h3>Membres</h3>
+      <ul class="sidebar-list" id="sidebar"></ul>
+    </aside>
+
+    <!-- CONTENU CV -->
+    <main class="cv-content">
+
+      <!-- HERO -->
+      <section class="cv-hero">
+        <div class="cv-avatar" id="cv-avatar">KV</div>
+        <div class="cv-hero-info">
+          <h1 id="cv-name"></h1>
+          <p id="cv-role" class="cv-role"></p>
+          <div class="cv-tags" id="cv-skills"></div>
+        </div>
+      </section>
+
+      <!-- À PROPOS -->
+      <section class="cv-section">
+        <h2><span class="section-icon">👤</span> À propos</h2>
+        <p id="cv-about"></p>
+      </section>
+
+      <!-- FORMATION -->
+      <section class="cv-section">
+        <h2><span class="section-icon">🎓</span> Formation</h2>
+        <p id="cv-formation"></p>
+      </section>
+
+      <!-- EXPÉRIENCES -->
+      <section class="cv-section">
+        <h2><span class="section-icon">💼</span> Expériences</h2>
+        <p id="cv-experience"></p>
+      </section>
+
+      <!-- MÉDIAS -->
+      <section class="cv-section">
+        <h2><span class="section-icon">🎬</span> Présentation</h2>
+        <div id="cv-media">
+          <p class="media-label">Vidéo de présentation</p>
+          <video id="cv-video" controls>
+            <source src="" type="video/mp4" />
+            Votre navigateur ne supporte pas la vidéo.
+          </video>
+          <p class="media-label" style="margin-top: 16px;">Bio audio</p>
+          <audio id="cv-audio" controls>
+            <source src="" type="audio/mpeg" />
+            Votre navigateur ne supporte pas l'audio.
+          </audio>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 CV Groupe — ICT202</p>
+  </footer>
+
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
